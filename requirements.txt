@@ -1,0 +1,13 @@
+qwen_vl_utils
+torchvision
+transformers
+python_dotenv
+accelerate
+speechrecognition
+pydub
+pyaudio
+librosa
+peft
+hf_xet 
+fancy-subprocess
+platform
